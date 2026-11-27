@@ -11,12 +11,12 @@ It is applied to three areas with very different mapping histories:
 
 <table>
 <tr>
-<td><img src="figures/bhopal_zoom_qgis_map.png" alt="Huzur, Bhopal (central detail)"></td>
+<td><img src="figures/bhopal_zoom_qgis_map.png" alt="Huzur, Bhopal "></td>
 <td><img src="figures/shinjuku_qgis_map.png" alt="Shinjuku, Tokyo"></td>
 <td><img src="figures/singapore_queenstown_qgis_map.png" alt="Queenstown, Singapore"></td>
 </tr>
 <tr>
-<td align="center">Huzur, Bhopal (central detail)</td><td align="center">Shinjuku, Tokyo</td><td align="center">Queenstown, Singapore</td>
+<td align="center">Huzur, Bhopal </td><td align="center">Shinjuku, Tokyo</td><td align="center">Queenstown, Singapore</td>
 </tr>
 </table>
 
