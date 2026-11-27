@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OSMnx download cache and run logs (recreated by running the scripts)
+cache/
+logs/
+
+# Large GeoPackages (recreated by completeness.py and lisa.py)
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+
+# QGIS temporary / backup files and world files from map exports
+*.qgz~
+*.qgs~
+*.qgd
+*.pgw
+*.aux.xml
+
+# Local map-making tools (QGIS script and projects); only the exported maps are published
+qgis_map.py
+*.qgz
+
+# Early manual layout tests
+outputs/bhopal/bhopal maps layout.png
+outputs/bhopal/Bhopal_layout.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
